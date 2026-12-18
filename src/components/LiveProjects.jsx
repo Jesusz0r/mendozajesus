@@ -5,29 +5,29 @@ import {
   AudioLines,
   Building2,
   CircuitBoard,
-  GitFork,
-  HeartPulse,
-  MessagesSquare,
-  PanelsTopLeft,
+  ClipboardCheck,
+  Bird,
+  Truck,
+  Receipt,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 const productionProjects = [
   {
-    id: "citationPath",
-    name: "Citation Path",
-    url: "https://citationpath.com",
-    domain: "citationpath.com",
-    icon: GitFork,
+    id: "xalli",
+    name: "Xalli",
+    url: "https://xalli.app",
+    domain: "xalli.app",
+    icon: ClipboardCheck,
     x: 21,
     y: 20,
   },
   {
-    id: "baiivo",
-    name: "Baiivo",
-    url: "https://baiivo.com",
-    domain: "baiivo.com",
-    icon: PanelsTopLeft,
+    id: "xierre",
+    name: "Xierre",
+    url: "https://xierre.com",
+    domain: "xierre.com",
+    icon: Receipt,
     x: 79,
     y: 20,
   },
@@ -41,11 +41,11 @@ const productionProjects = [
     y: 50,
   },
   {
-    id: "onLeads",
-    name: "OnLeads",
-    url: "https://onleads.chat",
-    domain: "onleads.chat",
-    icon: MessagesSquare,
+    id: "docklyx",
+    name: "Docklyx",
+    url: "https://docklyx.com",
+    domain: "docklyx.com",
+    icon: Truck,
     x: 79,
     y: 50,
   },
@@ -59,11 +59,11 @@ const productionProjects = [
     y: 80,
   },
   {
-    id: "moodMentor",
-    name: "MoodMentor",
-    url: "https://moodmentor.app",
-    domain: "moodmentor.app",
-    icon: HeartPulse,
+    id: "arventry",
+    name: "Arventry",
+    url: "https://arventry.com",
+    domain: "arventry.com",
+    icon: Bird,
     x: 79,
     y: 80,
   },
@@ -73,7 +73,6 @@ const LiveProjects = () => {
   const { t } = useTranslation();
   const [selectedId, setSelectedId] = useState(productionProjects[0].id);
   const selected = productionProjects.find((project) => project.id === selectedId);
-  const SelectedIcon = selected.icon;
 
   return (
     <section id="projects" aria-labelledby="projects-title" className="workbench">
@@ -146,19 +145,25 @@ const LiveProjects = () => {
             <p>{t("projects.inspector")}</p>
             <span aria-hidden="true">↗</span>
           </div>
-          <div className="inspector-detail" aria-live="polite" aria-atomic="true">
-            <div className="inspector-symbol" aria-hidden="true">
-              <SelectedIcon size={54} strokeWidth={1.1} />
-            </div>
-            <p className="eyebrow">{t(`projects.items.${selected.id}.category`)}</p>
-            <h3>{selected.name}</h3>
-            <p className="project-description">{t(`projects.items.${selected.id}.description`)}</p>
-            <p className="inspector-domain">{selected.domain}</p>
+          <div className="inspector-panels" aria-live="polite" aria-atomic="true">
+            {productionProjects.map(({ id, name, domain, url, icon: Icon }) => (
+              <div key={id} className="inspector-panel" hidden={id !== selectedId}>
+                <div className="inspector-detail">
+                  <div className="inspector-symbol" aria-hidden="true">
+                    <Icon size={54} strokeWidth={1.1} />
+                  </div>
+                  <p className="eyebrow">{t(`projects.items.${id}.category`)}</p>
+                  <h3>{name}</h3>
+                  <p className="project-description">{t(`projects.items.${id}.description`)}</p>
+                  <p className="inspector-domain">{domain}</p>
+                </div>
+                <a className="action-link" href={url} target="_blank" rel="noopener">
+                  {t("projects.visit", { project: name })}
+                  <ArrowUpRight size={20} aria-hidden="true" />
+                </a>
+              </div>
+            ))}
           </div>
-          <a className="action-link" href={selected.url} target="_blank" rel="noreferrer">
-            {t("projects.visit", { project: selected.name })}
-            <ArrowUpRight size={20} aria-hidden="true" />
-          </a>
         </aside>
       </div>
       <div className="workbench-footnote">

@@ -400,6 +400,11 @@
   font-size: 11px;
   text-transform: uppercase;
 }
+.inspector-panels, .inspector-panel:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
 .inspector-detail { flex: 1; }
 .inspector-symbol { color: var(--color-signal); margin: 23px 0; }
 .inspector-detail .eyebrow { font-size: 11px; }

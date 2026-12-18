@@ -53,29 +53,29 @@
     "visit": "Open {{project}}",
 
     "items": {
-      "citationPath": {
-        "category": "AI discoverability",
-        "description": "An evidence-led platform for auditing and improving AI-search visibility."
+      "xalli": {
+        "category": "Accounts payable",
+        "description": "Software for managing supplier payments and tracking tax compliance on incoming invoices."
       },
-      "baiivo": {
-        "category": "Business operations",
-        "description": "A connected workspace for client work, billing, and business operations."
+      "xierre": {
+        "category": "Accounts receivable",
+        "description": "Analyzes Mexican electronic invoices (CFDIs) to identify outstanding balances and flag tax risks."
       },
       "crematic": {
         "category": "Real estate intelligence",
         "description": "AI-powered commercial real estate underwriting and investment committee memos."
       },
-      "onLeads": {
-        "category": "Conversational AI",
-        "description": "An AI chat widget for lead engagement, qualification, and appointment booking."
+      "docklyx": {
+        "category": "Logistics",
+        "description": "AI-powered software for coordinating truck movements in freight yards and assigning loading docks."
       },
       "voztro": {
         "category": "Voice AI",
         "description": "Voice agents that help Mexican businesses handle customer calls around the clock."
       },
-      "moodMentor": {
-        "category": "Wellbeing",
-        "description": "An AI-powered mood-tracking app for reflection and daily wellbeing insights."
+      "arventry": {
+        "category": "Poultry management",
+        "description": "An AI platform that helps poultry integrators monitor production across their farms."
       }
     }
   },

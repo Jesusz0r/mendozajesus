@@ -53,29 +53,29 @@
     "visit": "Abrir {{project}}",
 
     "items": {
-      "citationPath": {
-        "category": "Visibilidad en IA",
-        "description": "Una plataforma basada en evidencia para auditar y mejorar la visibilidad en buscadores de IA."
+      "xalli": {
+        "category": "Cuentas por pagar",
+        "description": "Software para gestionar pagos a proveedores y llevar el control fiscal de las facturas recibidas."
       },
-      "baiivo": {
-        "category": "Operaciones de negocio",
-        "description": "Un espacio de trabajo conectado para clientes, facturación y operaciones de negocio."
+      "xierre": {
+        "category": "Cuentas por cobrar",
+        "description": "Analiza los CFDI del SAT para identificar facturas pendientes de cobro y detectar riesgos fiscales."
       },
       "crematic": {
         "category": "Inteligencia inmobiliaria",
         "description": "Análisis inmobiliario comercial y memorandos para comités de inversión con IA."
       },
-      "onLeads": {
-        "category": "IA conversacional",
-        "description": "Un widget de chat con IA para captar, calificar y agendar citas con clientes potenciales."
+      "docklyx": {
+        "category": "Logística",
+        "description": "Software con IA para coordinar el movimiento de camiones en patios y la asignación de andenes."
       },
       "voztro": {
         "category": "IA de voz",
         "description": "Agentes de voz que ayudan a negocios mexicanos a atender llamadas de clientes todo el día."
       },
-      "moodMentor": {
-        "category": "Bienestar",
-        "description": "Una aplicación de seguimiento del estado de ánimo con IA para la reflexión y el bienestar diario."
+      "arventry": {
+        "category": "Gestión avícola",
+        "description": "Una plataforma con IA para que las integradoras avícolas supervisen la producción en sus granjas."
       }
     }
   },
